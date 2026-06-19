@@ -43,6 +43,7 @@ Awesome list of free file hosting sites, organized by features.
 | [Uguu](https://uguu.se) | Unlimited        | 128 MB            | 3 hours                                           | Can't login                                            | All file types                                                                |
 | [Linx Server](https://drop.xtrafrancyz.net/) | Unlimited  | 256 MB       | Choose 1m, 5m, 1h, 1d, 1w, 2w          | Can't login                                            | All file types, except `.exe`                                                 |
 | [Ex Mozilla's Send Community Instances](https://github.com/timvisee/send-instances/) | Varies  | Varies       | Varies          | Can't login                                            | All file types                                                 |
+| [Snapy](https://snapy.host) | Unlimited | 100 MB per file | Permanent (optional expiry) | Not required, optional account | Files, HTML pages & static sites (React/Next.js export, zipped) |
 
 
 
